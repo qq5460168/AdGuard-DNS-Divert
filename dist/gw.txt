@@ -1,5 +1,5 @@
 # AdGuard Home DNS 分流配置 - 黑名单模式（逐条规则）
-# 自动生成于 2026-12-04 20:07:30
+# 自动生成于 2026-12-05 13:18:10
 # 黑名单模式：命中国外域名走国外DNS，其他走国内DNS
 # 包含自定义域名DNS规则
 
@@ -69,7 +69,7 @@ https://dns.alidns.com/dns-query
 [/youku.com/]https://dns.alidns.com/dns-query
 
 #==================================================
-# 国外域名规则（共 33016 个域名，逐条规则）
+# 国外域名规则（共 33019 个域名，逐条规则）
 # 已排除 18 个自定义DNS域名（含通配符模糊覆盖）
 #==================================================
 [/000webhost.com/]127.0.0.1:7874
@@ -23858,6 +23858,7 @@ https://dns.alidns.com/dns-query
 [/qgadmin.qatp1.net/]127.0.0.1:7874
 [/qgadmin.qcpp1.net/]127.0.0.1:7874
 [/qgadmin.qpdp1.net/]127.0.0.1:7874
+[/qgcmz.com/]127.0.0.1:7874
 [/qgirl.com.tw/]127.0.0.1:7874
 [/qhigh.com/]127.0.0.1:7874
 [/qi-gong.me/]127.0.0.1:7874
@@ -30666,6 +30667,7 @@ https://dns.alidns.com/dns-query
 [/waf.ac.uk/]127.0.0.1:7874
 [/waffle1999.com/]127.0.0.1:7874
 [/wahas.com/]127.0.0.1:7874
+[/waifulabs.com/]127.0.0.1:7874
 [/waigaobu.com/]127.0.0.1:7874
 [/waikeung.org/]127.0.0.1:7874
 [/wailaike.net/]127.0.0.1:7874
@@ -31844,6 +31846,7 @@ https://dns.alidns.com/dns-query
 [/xn--ruq8a011kt6y.xn--hxt814e/]127.0.0.1:7874
 [/xn--sgt856gbjl.cc/]127.0.0.1:7874
 [/xn--sjqr38j.com/]127.0.0.1:7874
+[/xn--tiq30f9x7a5ym3tz.com/]127.0.0.1:7874
 [/xn--tkry91n.com/]127.0.0.1:7874
 [/xn--u2u927b.com/]127.0.0.1:7874
 [/xn--ubt498knmf.com/]127.0.0.1:7874
