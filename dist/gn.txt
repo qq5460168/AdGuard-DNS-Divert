@@ -1,5 +1,5 @@
 # AdGuard Home DNS 分流配置 - 白名单模式（逐条规则）
-# 自动生成于 2026-12-14 19:38:48
+# 自动生成于 2026-12-16 01:42:23
 # 白名单模式：命中国内域名走国内DNS，其他走国外DNS
 # 包含自定义域名DNS规则
 
@@ -62,7 +62,7 @@
 [/youku.com/]https://dns.alidns.com/dns-query
 
 #==================================================
-# 国内域名规则（共 108224 个域名，逐条规则）
+# 国内域名规则（共 108180 个域名，逐条规则）
 # 已排除 27 个自定义DNS域名（含通配符模糊覆盖）
 #==================================================
 [/0.xn--czrs0t/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -1773,7 +1773,6 @@
 [/163.gg/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/163.lu/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/163.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/163.xn--3bst00m/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/163110.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/1633.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/1633.store/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -2257,7 +2256,6 @@
 [/18av.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/18daxue.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/18dx.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/18fzl.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/18guanjia.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/18imall.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/18inet.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -3094,7 +3092,6 @@
 [/2k2k.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/2kb.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/2kfb.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/2kk.cc/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/2kka.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/2kno.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/2ktq.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -4394,7 +4391,6 @@
 [/4846.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/4848360.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/48575.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/4869.cc/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/487.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/4888.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/4888033.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -4956,7 +4952,6 @@
 [/51open.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/51opone.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/51ops.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/51p.co/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/51panhuo.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/51papers.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/51peptide.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -6458,7 +6453,6 @@
 [/6711.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/6711img.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/672m1z9ogj.world/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/67318n.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/67623.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/677.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/677.vip/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -6823,7 +6817,6 @@
 [/751257.vip/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/75184.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/75271.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/75367.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/75510010.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/756u.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/7574.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -6844,7 +6837,6 @@
 [/766.ink/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/7663.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/76642464.cfd/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/766er.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/766vd.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/7676.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/767qkdj34u.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -8359,7 +8351,6 @@
 [/998.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/9982.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/998231.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/998274.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/99844666.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/998917.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/998jx.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -9181,6 +9172,7 @@
 [/adzhp.cc/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/adzhp.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/adzhp.site/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
+[/adzhp.xyz/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/adznb.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/adzshd.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ae-inbr.xin/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -12232,7 +12224,6 @@
 [/aw-ol.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/aw.cc/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/awaker.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/awaliwa.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/awardsequence.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/awc618.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/awcloud.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -14518,7 +14509,6 @@
 [/bigquant.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/bigtide.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/biguiyuan.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/biguolunwen.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/biguotk.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/bigwayseo.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/bigwh.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -16544,7 +16534,6 @@
 [/bushi123.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/busilinq.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/businessconnectchina.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/businessweekchina.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/busionline.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/busituzi.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/busnc.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -17513,8 +17502,6 @@
 [/carodpiano.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/carp56.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/carpoly.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/carrotchou.blog/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/carrotchou.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/cars001.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/carschina.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/carsmp3.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -19655,7 +19642,6 @@
 [/china-cmd.org/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/china-cnic.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/china-co.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/china-coc.org/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/china-consulate.org/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/china-core.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/china-cotton.org/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -23416,7 +23402,6 @@
 [/cootekservice.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/coovee.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/coovee.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/coowor.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/cooyun.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/cop.cdnetworks.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/copl.com.hk/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -24539,6 +24524,7 @@
 [/csgkjt.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/csgky.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/csgo.wmsj.cn/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
+[/csgo2.wiki/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/csgocn.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/csgongshui.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/csgozbt.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -27961,7 +27947,6 @@
 [/dnscdn004.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dnsce.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dnscnc.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/dnscourse.xyz/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dnsdaquan.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dnsddos.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dnsdizhi.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -28147,7 +28132,6 @@
 [/dogfight360.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dogfuzhu.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/doggygosubs.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/doghun.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/doglg.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/doglobal.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dogmr.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -28180,7 +28164,6 @@
 [/dolphin-browser.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dolphin-global.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dolphin.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/dolphincube.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dolphinpaper.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dolphinphp.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/dom-3d.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -32417,7 +32400,6 @@
 [/feishuzw.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/feisiplus.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/feistech.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/feisu.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/feisuwx.org/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/feisuxs.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/feitengsoft.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -34147,7 +34129,6 @@
 [/fuyuehotels.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fuyuncc.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fuyunjiasu.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/fuyuzhe.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fuz.cc/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fuzadu.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/fuzamei.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -34693,7 +34674,6 @@
 [/gankh5.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ganlj.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ganlongjt.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/ganlv.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ganlvji.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ganniu.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ganode.org/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -36728,7 +36708,6 @@
 [/goldsupplier.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/goldtianyan.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/goldvole.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/goldwaterhk.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/goldwind.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/golenpower.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/golfvv.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -37667,7 +37646,6 @@
 [/guanliyun.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/guanmeikj.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/guannews.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/guanngxu.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/guanpark.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/guanpindiaosu.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/guanquanapp.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -38045,7 +38023,6 @@
 [/gusspro.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gusucaishui.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gusuwang.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/guteke.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gutlighting.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gutou.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gutousoft.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -38600,7 +38577,6 @@
 [/gxhengda.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gxheyumaoyi.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gxhezhixin.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/gxhfba.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gxhfdqsb.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gxhfyy.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gxhg.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -39207,7 +39183,6 @@
 [/gxqztv.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gxqztz.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gxqzxw.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/gxqzxyd.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gxqzyz.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gxqzzy.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/gxrasafety.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -40512,7 +40487,6 @@
 [/h5gd.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/h5gdsvip.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/h5gdvip.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/h5in.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/h5jun.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/h5king.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/h5kuai.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -44448,6 +44422,7 @@
 [/hopechart.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hopecool.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hopeda.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
+[/hopegoo.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hopegoocdn.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hopemedinc.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hopenoah.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -45128,7 +45103,6 @@
 [/huabot.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/huacai-tech.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/huacai.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/huacaihuayi.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/huacaijia.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/huacaole.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/huacemedia.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -45677,7 +45651,6 @@
 [/hubeiyongtai.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hubeizhengao.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hubiao168.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/hubiazhi.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hubing.online/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hubpd.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hubsound.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -46437,7 +46410,6 @@
 [/hxkqyxzz.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hxl88.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hxland.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/hxlbc.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hxlbd.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hxledu.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/hxlhjt.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -49914,7 +49886,6 @@
 [/ixiatxt.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ixigua.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ixiguavideo.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/ixilou.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/iximo.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ixingfei.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ixinglu.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -51199,7 +51170,6 @@
 [/jiayougo.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/jiayoujsq.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/jiayouxueba.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/jiayouzhandian.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/jiayu.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/jiayu.yoga/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/jiayuan-ev.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -56046,7 +56016,6 @@
 [/koudai.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/koudai8.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/koudaigou.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/koudaili.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/koudaionline.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/koudaionline.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/koudaistory.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -56121,6 +56090,7 @@
 [/kr126.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/krahag.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/krd168.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
+[/krene.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/krenzheng.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/kridol.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/kriszhang.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -56241,7 +56211,6 @@
 [/ksxianda.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ksydns.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ksydx.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/ksyiqiwan.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ksyll.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ksymsbz.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/ksyna.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -58098,6 +58067,7 @@
 [/leyoo.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/leyoujia.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/leyu.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
+[/leyuansu.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/leyue100.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/leyuglobal.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/leyun.cm/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -59292,7 +59262,6 @@
 [/liyunol.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/liyuplay.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/liyx.fun/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/lizaberese.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/lizaike.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/lizhehaozhongyi.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/lizhenauto.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -61615,7 +61584,6 @@
 [/maoyingaipu.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/maoyouxi.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/maoyt.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/maoyun.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/maozhishi.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/maozhuashow.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/maozierp.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -63157,7 +63125,6 @@
 [/mingjignfang.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/mingjinglu.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/mingjiudu.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/mingjun2008.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/mingjuyoupin.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/minglian.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/minglunlaw.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -66399,7 +66366,6 @@
 [/njherun.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/njheyang.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/njhgame.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/njhightech.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/njhipower.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/njhjgs.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/njhjyy.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -66861,7 +66827,6 @@
 [/nndegas.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/nndims.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/nndj168.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/nndjg.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/nndjxcl.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/nndsj.co/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/nndssk.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -70589,6 +70554,7 @@
 [/prcvalve.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/precision-biotech.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/precision-biz.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
+[/prelookvision.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/preludeid.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/premedglobal.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/presenceall.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -72201,7 +72167,6 @@
 [/qirui.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qiruikeji2019.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qisankeji.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/qisaoba.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qishenghuo.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qishiruye.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qishixitong.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -73661,7 +73626,6 @@
 [/qzzres.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/qzzyyy.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/r-china.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/r-tms.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/r.bing.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/r.biz/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/r11cc.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -75630,7 +75594,6 @@
 [/sanki-e.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/sanki-suzhou.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/sankki.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/sankton.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/sankuai.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/sankumao.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/sanlan123.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -93487,7 +93450,6 @@
 [/woyaosai.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/woying.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/woyo.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/woyonghj.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/woyouche.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/wozaixiaoyuan.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/wozhangwan.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -94996,7 +94958,6 @@
 [/xdtev.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xdtos.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xduim.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/xduoo.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xduoyu.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xduph.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xdwan.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -95335,7 +95296,6 @@
 [/xianer.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xianfae.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xianfan2022.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/xianfengjiayuan.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xianfengsg.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xianfengyiyao.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xiang.xin/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -95851,7 +95811,6 @@
 [/xiaowangshen.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xiaowangyun.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xiaowazi.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/xiaoweichen.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xiaoweigod.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xiaoweijia.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xiaoweijiankang.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -97456,6 +97415,7 @@
 [/xn--pss89e6xl72g.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xn--ptua509t.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xn--q20av2y36ac54a.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
+[/xn--q2yz96cd1c.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xn--qzwx3ij21azka.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xn--r8s65df7admf92a.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xn--rhqr3ykwbm05aegjqxb.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -97474,6 +97434,7 @@
 [/xn--sdc-l44eu9i.xn--czr694b/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xn--sgt856gbjl.cc/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xn--sosw2ge0bs10aoq0a.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
+[/xn--sss604efuw.cc/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xn--swts8irvtrtr.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xn--tbtmsj-9x3kw827a.xn--3ds443g/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xn--tfr181fg2az43a.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -98471,7 +98432,6 @@
 [/xyfish.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xyfsy.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xyg100.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/xygdcm.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xygmed.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xygre.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/xygsjt.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -105439,7 +105399,6 @@
 [/zhonghuamba.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zhonghuameiwang.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zhonghuanjianbj.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/zhonghuanus.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zhonghuaqiming.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zhonghuasuan.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zhonghuaying.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -105554,7 +105513,6 @@
 [/zhongxinwei.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zhongxinzhongxue.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zhongxisunve.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/zhongxues.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zhongxuewuyou.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zhongxuewy.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zhongxunrunda.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -107436,7 +107394,6 @@
 [/zssmk.net/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zssph.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zsswjt.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/zssxyy.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zsszsh.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zsszyy.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zstack.io/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
@@ -107739,7 +107696,6 @@
 [/zushoushou.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zuszw.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zutingwan.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
-[/zuulee.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zuwuzhuyi.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zuxiaoqi.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
 [/zuxiaoyi.com/]221.179.155.209 221.179.155.193 180.76.76.76 119.29.29.29 223.5.5.5 114.114.114.114 https://doh.pub/dns-query https://dns.alidns.com/dns-query
