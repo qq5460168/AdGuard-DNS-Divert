@@ -1,5 +1,5 @@
 # AdGuard Home DNS 分流配置 - 黑名单模式（逐条规则）
-# 自动生成于 2026-12-27 11:32:06
+# 自动生成于 2026-12-28 11:57:10
 # 黑名单模式：命中国外域名走国外DNS，其他走国内DNS
 # 包含自定义域名DNS规则
 
@@ -69,7 +69,7 @@ https://dns.alidns.com/dns-query
 [/youku.com/]https://dns.alidns.com/dns-query
 
 #==================================================
-# 国外域名规则（共 33024 个域名，逐条规则）
+# 国外域名规则（共 33061 个域名，逐条规则）
 # 已排除 18 个自定义DNS域名（含通配符模糊覆盖）
 #==================================================
 [/000webhost.com/]127.0.0.1:7874
@@ -1926,6 +1926,7 @@ https://dns.alidns.com/dns-query
 [/anniesland-fe.ac.uk/]127.0.0.1:7874
 [/anniesland.ac.uk/]127.0.0.1:7874
 [/annstores.net/]127.0.0.1:7874
+[/anntw.com/]127.0.0.1:7874
 [/annualpelvicexam.com/]127.0.0.1:7874
 [/annualreviews.org/]127.0.0.1:7874
 [/anobii.com/]127.0.0.1:7874
@@ -2637,6 +2638,7 @@ https://dns.alidns.com/dns-query
 [/asiaone.com/]127.0.0.1:7874
 [/asiasociety.org/]127.0.0.1:7874
 [/asiatgp.com/]127.0.0.1:7874
+[/asiatimes.com/]127.0.0.1:7874
 [/asiatoday.us/]127.0.0.1:7874
 [/ask-sam.ac.uk/]127.0.0.1:7874
 [/ask.com/]127.0.0.1:7874
@@ -5449,6 +5451,7 @@ https://dns.alidns.com/dns-query
 [/bumptunes.com/]127.0.0.1:7874
 [/bunbunhk.com/]127.0.0.1:7874
 [/bunnylust.com/]127.0.0.1:7874
+[/bunshun.jp/]127.0.0.1:7874
 [/burningcamel.com/]127.0.0.1:7874
 [/burnley.ac.uk/]127.0.0.1:7874
 [/burstly.net/]127.0.0.1:7874
@@ -6159,6 +6162,7 @@ https://dns.alidns.com/dns-query
 [/cdnjs.com/]127.0.0.1:7874
 [/cdnlab.live/]127.0.0.1:7874
 [/cdnpure.com/]127.0.0.1:7874
+[/cdns.com.tw/]127.0.0.1:7874
 [/cdnst.net/]127.0.0.1:7874
 [/cdp1989.org/]127.0.0.1:7874
 [/cdp1998.org/]127.0.0.1:7874
@@ -6459,7 +6463,9 @@ https://dns.alidns.com/dns-query
 [/chi-med.ac.uk/]127.0.0.1:7874
 [/chi.ac.uk/]127.0.0.1:7874
 [/chialumni.ac.uk/]127.0.0.1:7874
+[/chiangraitimes.com/]127.0.0.1:7874
 [/chianxv.buzz/]127.0.0.1:7874
+[/chibanippo.co.jp/]127.0.0.1:7874
 [/chicagolandbmw.com/]127.0.0.1:7874
 [/chicagoncmtv.com/]127.0.0.1:7874
 [/chichester.ac.uk/]127.0.0.1:7874
@@ -6622,6 +6628,7 @@ https://dns.alidns.com/dns-query
 [/chubold.com/]127.0.0.1:7874
 [/chubun.com/]127.0.0.1:7874
 [/chugd.ac.uk/]127.0.0.1:7874
+[/chugoku-np.co.jp/]127.0.0.1:7874
 [/chuls.ac.uk/]127.0.0.1:7874
 [/chuneo.xyz/]127.0.0.1:7874
 [/chunja19.net/]127.0.0.1:7874
@@ -6976,6 +6983,7 @@ https://dns.alidns.com/dns-query
 [/cncrivals.com/]127.0.0.1:7874
 [/cnd.org/]127.0.0.1:7874
 [/cnet.com/]127.0.0.1:7874
+[/cnews.com.tw/]127.0.0.1:7874
 [/cnex.org.cn/]127.0.0.1:7874
 [/cnineu.com/]127.0.0.1:7874
 [/cnitter.com/]127.0.0.1:7874
@@ -8185,6 +8193,7 @@ https://dns.alidns.com/dns-query
 [/diamantewebcam.com/]127.0.0.1:7874
 [/diamm.ac.uk/]127.0.0.1:7874
 [/diamond.ac.uk/]127.0.0.1:7874
+[/diamond.jp/]127.0.0.1:7874
 [/diamondgirls.co.uk/]127.0.0.1:7874
 [/diamondgirlstudio.com/]127.0.0.1:7874
 [/dianapost.com/]127.0.0.1:7874
@@ -12372,6 +12381,7 @@ https://dns.alidns.com/dns-query
 [/globaljihad.net/]127.0.0.1:7874
 [/globalmediaoutreach.com/]127.0.0.1:7874
 [/globalmuseumoncommunism.org/]127.0.0.1:7874
+[/globalnewstv.com.tw/]127.0.0.1:7874
 [/globalrescue.net/]127.0.0.1:7874
 [/globalriskregulator.com/]127.0.0.1:7874
 [/globalsecurity.org/]127.0.0.1:7874
@@ -13100,6 +13110,7 @@ https://dns.alidns.com/dns-query
 [/gumroad.com/]127.0.0.1:7874
 [/gumtree.sg/]127.0.0.1:7874
 [/gun-world.net/]127.0.0.1:7874
+[/gunosy.com/]127.0.0.1:7874
 [/gunsamerica.com/]127.0.0.1:7874
 [/gunsandammo.com/]127.0.0.1:7874
 [/guo.media/]127.0.0.1:7874
@@ -13964,6 +13975,7 @@ https://dns.alidns.com/dns-query
 [/hogarth.ac.uk/]127.0.0.1:7874
 [/hoge.7jp.info/]127.0.0.1:7874
 [/hojemacau.com.mo/]127.0.0.1:7874
+[/hokkaido-np.co.jp/]127.0.0.1:7874
 [/hola.com/]127.0.0.1:7874
 [/hola.org/]127.0.0.1:7874
 [/holaporno.xxx/]127.0.0.1:7874
@@ -14615,6 +14627,7 @@ https://dns.alidns.com/dns-query
 [/i-cable.com/]127.0.0.1:7874
 [/i-centralwm.ac.uk/]127.0.0.1:7874
 [/i-lab.ac.uk/]127.0.0.1:7874
+[/i-meihua.com/]127.0.0.1:7874
 [/i-o-u.info/]127.0.0.1:7874
 [/i-part.com.tw/]127.0.0.1:7874
 [/i-scmp.com/]127.0.0.1:7874
@@ -15977,6 +15990,7 @@ https://dns.alidns.com/dns-query
 [/izles.net/]127.0.0.1:7874
 [/izlesem.org/]127.0.0.1:7874
 [/izmirautodeskegitimleri.com/]127.0.0.1:7874
+[/j-cast.com/]127.0.0.1:7874
 [/j.mp/]127.0.0.1:7874
 [/j2objc.org/]127.0.0.1:7874
 [/jabcomix.com/]127.0.0.1:7874
@@ -16202,6 +16216,7 @@ https://dns.alidns.com/dns-query
 [/jb.gg/]127.0.0.1:7874
 [/jb22.lol/]127.0.0.1:7874
 [/jbe-platform.com/]127.0.0.1:7874
+[/jbpress.ismedia.jp/]127.0.0.1:7874
 [/jbtalks.cc/]127.0.0.1:7874
 [/jbtalks.com/]127.0.0.1:7874
 [/jbtalks.my/]127.0.0.1:7874
@@ -16602,6 +16617,7 @@ https://dns.alidns.com/dns-query
 [/kamisama-maeda-lab.com/]127.0.0.1:7874
 [/kampalaexclusiveescorts.com/]127.0.0.1:7874
 [/kanald.com.tr/]127.0.0.1:7874
+[/kanaloco.jp/]127.0.0.1:7874
 [/kanav.info/]127.0.0.1:7874
 [/kangye.org/]127.0.0.1:7874
 [/kankan.today/]127.0.0.1:7874
@@ -16865,6 +16881,7 @@ https://dns.alidns.com/dns-query
 [/knti.ac.uk/]127.0.0.1:7874
 [/koalaporn.com/]127.0.0.1:7874
 [/kobbeatssbydredk.com/]127.0.0.1:7874
+[/kobe-np.co.jp/]127.0.0.1:7874
 [/kobe-pastel.com/]127.0.0.1:7874
 [/kobo.com/]127.0.0.1:7874
 [/kobobooks.com/]127.0.0.1:7874
@@ -16969,6 +16986,7 @@ https://dns.alidns.com/dns-query
 [/kyofun.com/]127.0.0.1:7874
 [/kyohk.net/]127.0.0.1:7874
 [/kyoto/]127.0.0.1:7874
+[/kyoto-np.co.jp/]127.0.0.1:7874
 [/kyoyue.com/]127.0.0.1:7874
 [/kyurem.com/]127.0.0.1:7874
 [/kyzyhello.com/]127.0.0.1:7874
@@ -20607,10 +20625,12 @@ https://dns.alidns.com/dns-query
 [/news.co.uk/]127.0.0.1:7874
 [/news.com.au/]127.0.0.1:7874
 [/news.ebc.net.tw/]127.0.0.1:7874
+[/news.livedoor.com/]127.0.0.1:7874
 [/news.msn.com.tw/]127.0.0.1:7874
 [/news.mt.co.kr/]127.0.0.1:7874
 [/news.nationalgeographic.com/]127.0.0.1:7874
 [/news.net.au/]127.0.0.1:7874
+[/news.ntv.co.jp/]127.0.0.1:7874
 [/news.omy.sg/]127.0.0.1:7874
 [/news.seehua.com/]127.0.0.1:7874
 [/news.sina.com.hk/]127.0.0.1:7874
@@ -20638,6 +20658,7 @@ https://dns.alidns.com/dns-query
 [/newscorpaustralia.com/]127.0.0.1:7874
 [/newsdetox.ca/]127.0.0.1:7874
 [/newsdh.com/]127.0.0.1:7874
+[/newsdig.tbs.co.jp/]127.0.0.1:7874
 [/newsensations.com/]127.0.0.1:7874
 [/newsextv.com/]127.0.0.1:7874
 [/newsexwap.com/]127.0.0.1:7874
@@ -20654,6 +20675,7 @@ https://dns.alidns.com/dns-query
 [/newsmaxtv.com/]127.0.0.1:7874
 [/newsnowfox.com/]127.0.0.1:7874
 [/newspeak.cc/]127.0.0.1:7874
+[/newspicks.com/]127.0.0.1:7874
 [/newsprestigenetwork.com.au/]127.0.0.1:7874
 [/newsprinters.co.uk/]127.0.0.1:7874
 [/newssyndication.com/]127.0.0.1:7874
@@ -20798,6 +20820,7 @@ https://dns.alidns.com/dns-query
 [/nicovideo.jp/]127.0.0.1:7874
 [/niees.ac.uk/]127.0.0.1:7874
 [/niesr.ac.uk/]127.0.0.1:7874
+[/nifty.com/]127.0.0.1:7874
 [/nighost.org/]127.0.0.1:7874
 [/night.livedoor.biz/]127.0.0.1:7874
 [/nightclub.eu/]127.0.0.1:7874
@@ -21029,6 +21052,7 @@ https://dns.alidns.com/dns-query
 [/niosii.net/]127.0.0.1:7874
 [/niran.ac.uk/]127.0.0.1:7874
 [/nirsoft.net/]127.0.0.1:7874
+[/nishinippon.co.jp/]127.0.0.1:7874
 [/nismod.ac.uk/]127.0.0.1:7874
 [/nist.gov/]127.0.0.1:7874
 [/nitter.cc/]127.0.0.1:7874
@@ -21698,6 +21722,7 @@ https://dns.alidns.com/dns-query
 [/okazudouga.tokyo/]127.0.0.1:7874
 [/okcoin.com/]127.0.0.1:7874
 [/okex.com/]127.0.0.1:7874
+[/okinawatimes.co.jp/]127.0.0.1:7874
 [/okk.tw/]127.0.0.1:7874
 [/okkisokuho.com/]127.0.0.1:7874
 [/oklink.com/]127.0.0.1:7874
@@ -22829,6 +22854,7 @@ https://dns.alidns.com/dns-query
 [/pinterest.vn/]127.0.0.1:7874
 [/pinterestmail.com/]127.0.0.1:7874
 [/pintool.com/]127.0.0.1:7874
+[/pinview.com.tw/]127.0.0.1:7874
 [/pinyinxiang.com/]127.0.0.1:7874
 [/pion.ac.uk/]127.0.0.1:7874
 [/pioneer-worker.forums-free.com/]127.0.0.1:7874
@@ -23535,6 +23561,7 @@ https://dns.alidns.com/dns-query
 [/presentationzen.com/]127.0.0.1:7874
 [/presidencylondoncollege.ac.uk/]127.0.0.1:7874
 [/president.ir/]127.0.0.1:7874
+[/president.jp/]127.0.0.1:7874
 [/presidentlee.tw/]127.0.0.1:7874
 [/press.vin/]127.0.0.1:7874
 [/prestige-av.com/]127.0.0.1:7874
@@ -26131,6 +26158,7 @@ https://dns.alidns.com/dns-query
 [/sloan.ac.uk/]127.0.0.1:7874
 [/slobodnaevropa.mk/]127.0.0.1:7874
 [/slotbitches.com/]127.0.0.1:7874
+[/slownews.com/]127.0.0.1:7874
 [/slsa.ac.uk/]127.0.0.1:7874
 [/slss.ac.uk/]127.0.0.1:7874
 [/slt-cdt.ac.uk/]127.0.0.1:7874
@@ -26161,6 +26189,7 @@ https://dns.alidns.com/dns-query
 [/smartline.com.au/]127.0.0.1:7874
 [/smartmailcloud.com/]127.0.0.1:7874
 [/smartnastran.com/]127.0.0.1:7874
+[/smartnews.com/]127.0.0.1:7874
 [/smartone.com/]127.0.0.1:7874
 [/smartoneholdings.com/]127.0.0.1:7874
 [/smartonerobotics.com/]127.0.0.1:7874
@@ -27535,6 +27564,7 @@ https://dns.alidns.com/dns-query
 [/taiwannews.com.tw/]127.0.0.1:7874
 [/taiwanonline.cc/]127.0.0.1:7874
 [/taiwansex.tw/]127.0.0.1:7874
+[/taiwantimes.com.tw/]127.0.0.1:7874
 [/taiwantoday.tw/]127.0.0.1:7874
 [/taiwantp.net/]127.0.0.1:7874
 [/taiwantt.org.tw/]127.0.0.1:7874
@@ -27598,6 +27628,7 @@ https://dns.alidns.com/dns-query
 [/targetedgrad.ac.uk/]127.0.0.1:7874
 [/targetimg1.com/]127.0.0.1:7874
 [/tarn.ac.uk/]127.0.0.1:7874
+[/taronews.tw/]127.0.0.1:7874
 [/tarr.uspto.gov/]127.0.0.1:7874
 [/tasc.ac.uk/]127.0.0.1:7874
 [/tascn.com.au/]127.0.0.1:7874
@@ -27868,8 +27899,11 @@ https://dns.alidns.com/dns-query
 [/thaichix.com/]127.0.0.1:7874
 [/thaicn.com/]127.0.0.1:7874
 [/thaicuties.com/]127.0.0.1:7874
+[/thaiexaminer.com/]127.0.0.1:7874
 [/thaigirls.net/]127.0.0.1:7874
 [/thaigirls100.net/]127.0.0.1:7874
+[/thaipbsworld.com/]127.0.0.1:7874
+[/thaipublica.org/]127.0.0.1:7874
 [/thamesgatewaycollege.ac.uk/]127.0.0.1:7874
 [/thamesvalleytraining.ac.uk/]127.0.0.1:7874
 [/thanet.ac.uk/]127.0.0.1:7874
@@ -28408,6 +28442,7 @@ https://dns.alidns.com/dns-query
 [/tokyo/]127.0.0.1:7874
 [/tokyo-247.com/]127.0.0.1:7874
 [/tokyo-hot.com/]127.0.0.1:7874
+[/tokyo-np.co.jp/]127.0.0.1:7874
 [/tokyo-porn-tube.com/]127.0.0.1:7874
 [/tokyo-sports.co.jp/]127.0.0.1:7874
 [/tokyo-tosho.net/]127.0.0.1:7874
@@ -29056,6 +29091,7 @@ https://dns.alidns.com/dns-query
 [/tx.me/]127.0.0.1:7874
 [/tx5254.com/]127.0.0.1:7874
 [/tx5ptbp7.com/]127.0.0.1:7874
+[/txbiz.tv-tokyo.co.jp/]127.0.0.1:7874
 [/txcloud.net/]127.0.0.1:7874
 [/txdirectv.com/]127.0.0.1:7874
 [/txmblr.com/]127.0.0.1:7874
@@ -31537,6 +31573,7 @@ https://dns.alidns.com/dns-query
 [/www1.biz/]127.0.0.1:7874
 [/www2.ohchr.org/]127.0.0.1:7874
 [/www2.rocketbbs.com/]127.0.0.1:7874
+[/www3.nhk.or.jp/]127.0.0.1:7874
 [/www8-hp.com/]127.0.0.1:7874
 [/wwwapple.com/]127.0.0.1:7874
 [/wwwapple.net/]127.0.0.1:7874
